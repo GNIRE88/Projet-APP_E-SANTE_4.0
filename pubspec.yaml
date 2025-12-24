@@ -1,0 +1,39 @@
+name: app
+description: " E-SANTÉ 4.0: UN SYSTEME  INTELLIGENT DE PREDICTION POUR UNE MEILLEURE PREVENTION 
+               DES MALADIES RESPIRATOIRES  "
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  
+
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets\image\LOGOSmartBreath.png
+    - assets\image\poumon1.jpg
+    - assets/image/google.png
+    - assets/image/logo.png
+    - assets/image/poumon.jpg
+    - assets/image/poumon2.jpg
+
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/image/logo.png"
